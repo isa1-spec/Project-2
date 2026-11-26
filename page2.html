@@ -226,7 +226,7 @@
         dot.classList.toggle("active", i === currentImage);
       });
 
-      // Update audio when the artwork changes
+      // audio changes when pic changes yay
       collageAudio.pause();
       collageAudio.src = artwork.sound;
       collageAudio.load();
@@ -253,7 +253,7 @@
       });
     });
 
-    // Reveal audio player
+    // show audio player yay
     audioButton.addEventListener("click", function() {
 
       const isOpening = audioContent.hidden;
@@ -271,7 +271,7 @@
 
     });
 
-    // Set the first artwork's sound
+    // artwork sound 1
     showImage(0);
 
   </script>
