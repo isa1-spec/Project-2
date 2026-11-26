@@ -1,5 +1,6 @@
 
 
+
 :root {
   --black: #000000;
   --purple: #972e8d;
@@ -62,7 +63,6 @@ h1,
 }
 
 
-
 #page-title a,
 #page-title a:visited,
 #page-title a:hover,
@@ -119,6 +119,7 @@ h3 {
 
 
 
+
 p {
   font-family: var(--body-font);
   font-weight: 400;
@@ -155,7 +156,6 @@ button:focus-visible {
 }
 
 
-
 header,
 footer {
   font-family: var(--body-font);
@@ -176,7 +176,6 @@ footer {
   width: 100%;
   margin: 30px auto;
 }
-
 
 
 nav {
@@ -401,7 +400,6 @@ iframe {
 
 
 
-
 li {
   color: var(--white);
   margin: 12px 0;
@@ -415,7 +413,6 @@ li::marker {
   list-style-position: inside;
   padding-left: 0;
 }
-
 
 
 
@@ -456,6 +453,7 @@ li::marker {
 }
 
 
+
 @media (max-width: 700px) {
 
   body {
@@ -486,6 +484,83 @@ li::marker {
     height: 250px;
   }
 
+}
+
+
+.illustration-page .page-container,
+.illustration-page .faq-box,
+.illustration-page .window,
+.illustration-page .artwork-box {
+  text-align: center;
+}
+
+.illustration-page .illustration-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.illustration-page .artwork-box p {
+  text-align: center;
+}
+
+
+.collage-page .carousel-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.collage-page .carousel-image-area {
+  flex: 1;
+  min-width: 0;
+}
+
+.collage-page #collage-image {
+  width: 100%;
+  max-width: 800px;
+}
+.collage-page #collage-image {
+  width: auto;
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
+
+.collage-page .carousel-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.collage-page .carousel-image-area {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.collage-page #collage-image {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 70vh;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.collage-page .carousel-arrow {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 700px) {
+  .collage-page .carousel-container {
+    gap: 8px;
+  }
 }
 
 
